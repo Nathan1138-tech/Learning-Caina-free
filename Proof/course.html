@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Caina Course</title>
+  <style>
+    body { font-family: Arial; margin: 20px; }
+    h1 { margin-bottom: 10px; }
+    .unit {
+      border: 1px solid #ccc;
+      margin-bottom: 10px;
+      border-radius: 4px;
+    }
+    .unit-header {
+      padding: 10px;
+      background: #f0f0f0;
+      cursor: pointer;
+      user-select: none;
+    }
+    .unit-lessons {
+      display: none;
+      padding: 10px 20px 10px 20px;
+      background: #fafafa;
+    }
+    .lesson-link {
+      display: block;
+      margin: 4px 0;
+      text-decoration: none;
+      color: #0066cc;
+    }
+    .lesson-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Caina Course</h1>
+<p>Select a unit, then choose a lesson.</p>
+
+<!-- ALPHABET UNIT -->
+<div class="unit">
+  <div class="unit-header" onclick="toggleUnit('alphabet')">
+    Alphabet ▼
+  </div>
+  <div class="unit-lessons" id="alphabet">
+    <a class="lesson-link" href="lesson1-vowels.html">
+      Lesson 1: Vowels (Sounds + Practice)
+    </a>
+    <a class="lesson-link" href="lesson2-consonants.html">
+      Lesson 2: Consonants (Sounds + Practice)
+    </a>
+  </div>
+</div>
+
+<!-- WORDS UNIT -->
+<div class="unit">
+  <div class="unit-header" onclick="toggleUnit('words')">
+    Words ▼
+  </div>
+  <div class="unit-lessons" id="words">
+    <a class="lesson-link" href="lesson3-animals.html">
+      Lesson 3: Animals
+    </a>
+    <a class="lesson-link" href="lesson4-weather.html">
+      Lesson 4: Weather
+    </a>
+    <a class="lesson-link" href="lesson5-spelling1.html">
+      Lesson 5: Spelling Test 1
+    </a>
+  </div>
+</div>
+
+<script>
+function toggleUnit(id) {
+  const box = document.getElementById(id);
+  if (box.style.display === "block") {
+    box.style.display = "none";
+  } else {
+    box.style.display = "block";
+  }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Caina Self-Paced Course – Lesson 3: Sentences</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      margin: 20px;
+      line-height: 1.5;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-bottom: 20px;
+    }
+    th, td {
+      border: 1px solid #999;
+      padding: 6px;
+    }
+    th {
+      background-color: #eee;
+    }
+    .practice {
+      border: 1px solid #ccc;
+      padding: 12px;
+      background-color: #f9f9f9;
+      margin-top: 20px;
+    }
+    button {
+      margin-top: 6px;
+      padding: 6px 10px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Caina Self-Paced Course</h1>
+<h2>Lesson 3: Sentences</h2>
+
+<p>
+Now that you know basic Caina words, you’re ready to build real sentences.
+Caina sentences are simple: <strong>Word Order = Person → Action → Object</strong>.
+</p>
+
+<hr>
+
+<h2>1. Sentence Structure</h2>
+
+<p>Here is the basic pattern:</p>
+
+<table>
+  <tr>
+    <th>Part</th>
+    <th>Meaning</th>
+    <th>Example</th>
+  </tr>
+  <tr>
+    <td>sina</td>
+    <td>person</td>
+    <td>sina</td>
+  </tr>
+  <tr>
+    <td>do</td>
+    <td>does / is doing</td>
+    <td>do</td>
+  </tr>
+  <tr>
+    <td>taba</td>
+    <td>food</td>
+    <td>taba</td>
+  </tr>
+</table>
+
+<p>
+Put them together:
+</p>
+
+<p><strong>sina do taba</strong> — “The person eats food.”</p>
+
+<hr>
+
+<h2>2. More Example Sentences</h2>
+
+<ul>
+  <li><strong>sina do faba</strong> — the person makes fire</li>
+  <li><strong>sina do eaba</strong> — the person uses water</li>
+  <li><strong>sina do mila</strong> — the person sees the sun</li>
+  <li><strong>sina do naro</strong> — the person sees the moon</li>
+</ul>
+
+<hr>
+
+<h2>3. Audio Practice</h2>
+
+<p>Tap play to hear the sentences spoken aloud.</p>
+
+<audio controls>
+  <source src="sentences.mp3" type="audio/mpeg">
+  <source src="sentences.m4a" type="audio/mp4">
+  Your browser does not support the audio element.
+</audio>
+
+<hr>
+
+<h2>4. Interactive Practice</h2>
+
+<div class="practice">
+  <h3>Practice 1: Translate to English</h3>
+
+  <p>sina do faba = <input id="s1" type="text" size="25"></p>
+  <p>sina do eaba = <input id="s2" type="text" size="25"></p>
+  <p>sina do taba = <input id="s3" type="text" size="25"></p>
+
+  <button onclick="checkTranslate()">Check Answers</button>
+  <p id="tResult"></p>
+</div>
+
+<script>
+function checkTranslate() {
+  let correct = {
+    s1: "the person makes fire",
+    s2: "the person uses water",
+    s3: "the person eats food"
+  };
+
+  let score = 0;
+
+  if (document.getElementById("s1").value.toLowerCase().includes("fire")) score++;
+  if (document.getElementById("s2").value.toLowerCase().includes("water")) score++;
+  if (document.getElementById("s3").value.toLowerCase().includes("food")) score++;
+
+  document.getElementById("tResult").innerHTML =
+    "You got " + score + "/3 correct!";
+}
+</script>
+
+<div class="practice">
+  <h3>Practice 2: Build a Sentence</h3>
+  <p>Use the pattern: <strong>sina do ___</strong></p>
+
+  <p>Your sentence: <input id="build" type="text" size="30"></p>
+
+  <button onclick="saveSentence()">Save</button>
+  <p id="savedSentence"></p>
+</div>
+
+<script>
+function saveSentence() {
+  let s = document.getElementById("build").value.trim();
+
+  if (!s) {
+    document.getElementById("savedSentence").innerHTML =
+      "Please enter a sentence.";
+    return;
+  }
+
+  document.getElementById("savedSentence").innerHTML =
+    "Saved! Your sentence: <strong>" + s + "</strong>";
+}
+</script>
+
+<hr>
+
+<h2>5. Next Lesson</h2>
+<p>When you're ready, continue to Lesson 4: Grammar.</p>
+
+<a class="lesson-link" href="lesson4.html">Lesson 4: Grammar</a>
+
+</body>
+</html>

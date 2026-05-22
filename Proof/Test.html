@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Caina Test</title>
+  <style>
+    body { font-family: Arial; margin: 20px; line-height: 1.5; }
+    h2 { margin-top: 30px; }
+    .question { margin: 8px 0; }
+    input { width: 260px; }
+  </style>
+</head>
+<body>
+
+<h1>Caina Language Test</h1>
+
+<!-- SECTION 1 -->
+<h2>Section 1 — Alphabet</h2>
+
+<div class="question">1. A = <input id="a1"></div>
+<div class="question">2. E = <input id="a2"></div>
+<div class="question">3. I = <input id="a3"></div>
+<div class="question">4. O = <input id="a4"></div>
+<div class="question">5. U = <input id="a5"></div>
+
+<div class="question">6. bacina (a/b/c) = <input id="a6"></div>
+<div class="question">7. faba (a/b/c) = <input id="a7"></div>
+<div class="question">8. eaba (a/b/c) = <input id="a8"></div>
+<div class="question">9. mila (a/b/c) = <input id="a9"></div>
+<div class="question">10. naro (a/b/c) = <input id="a10"></div>
+
+<!-- SECTION 2 -->
+<h2>Section 2 — Basic Words</h2>
+
+<div class="question">11. faba = <input id="a11"></div>
+<div class="question">12. eaba = <input id="a12"></div>
+<div class="question">13. gaba = <input id="a13"></div>
+<div class="question">14. haba = <input id="a14"></div>
+<div class="question">15. mila = <input id="a15"></div>
+<div class="question">16. naro = <input id="a16"></div>
+<div class="question">17. sina = <input id="a17"></div>
+<div class="question">18. taba = <input id="a18"></div>
+
+<div class="question">19. “sun” (a/b/c) = <input id="a19"></div>
+<div class="question">20. “person” (a/b/c) = <input id="a20"></div>
+
+<!-- SECTION 3 -->
+<h2>Section 3 — Sentences</h2>
+
+<div class="question">21. sina do faba = <input id="a21"></div>
+<div class="question">22. sina do eaba = <input id="a22"></div>
+<div class="question">23. sina do taba = <input id="a23"></div>
+
+<div class="question">24. Build a sentence: <input id="a24"></div>
+
+<div class="question">25. “The person sees the moon.” (a/b/c) = <input id="a25"></div>
+
+<!-- SECTION 4 -->
+<h2>Section 4 — Grammar</h2>
+
+<div class="question">26. Make it a question: sina do faba → <input id="a26"></div>
+<div class="question">27. Make it a question: sina do eaba → <input id="a27"></div>
+
+<div class="question">28. Make it negative: sina do taba → <input id="a28"></div>
+<div class="question">29. Make it negative: sina do mila → <input id="a29"></div>
+
+<div class="question">30. Build your own sentence: <input id="a30"></div>
+
+<br><br>
+
+<button onclick="submitTest()">Submit</button>
+
+<script>
+function submitTest() {
+  let answers = {};
+
+  for (let i = 1; i <= 30; i++) {
+    answers["a" + i] = document.getElementById("a" + i).value;
+  }
+
+  localStorage.setItem("cainaTestAnswers", JSON.stringify(answers));
+  window.location.href = "caina-score.html";
+}
+</script>
+
+</body>
+</html>

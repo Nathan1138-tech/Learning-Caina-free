@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Spelling Test 4</title>
+  <style>
+    body { font-family: Arial; margin: 20px; line-height: 1.5; }
+    h1, h2 { color: #333; }
+    .section {
+      margin-top: 20px;
+      padding: 12px;
+      border: 1px solid #ccc;
+      background: #f9f9f9;
+    }
+    .question { margin: 8px 0; }
+    input { width: 260px; }
+    #activities { display: none; }
+  </style>
+</head>
+<body>
+
+<h1>Spelling Test 4</h1>
+
+<!-- LIST MODE -->
+<div id="list-section" class="section">
+  <h2>Study the List</h2>
+  <p>Study the words and their meanings. When you are ready, click READY.</p>
+
+  <ol>
+    <li>fira — bright heat</li>
+    <li>mavo — soft cloud</li>
+    <li>salu — fresh air</li>
+    <li>lena — calm water</li>
+    <li>rino — strong wind</li>
+    <li>taro — open space</li>
+    <li>gima — gentle touch</li>
+    <li>hilo — warm breeze</li>
+    <li>canu — small hill</li>
+    <li>bira — young animal</li>
+    <li>feno — glowing fire</li>
+    <li>nalu — drifting leaf</li>
+    <li>mira — quiet path</li>
+    <li>saro — sweet smell</li>
+    <li>limo — smooth stone</li>
+    <li>rabu — deep sound</li>
+    <li>tina — early morning</li>
+    <li>goro — heavy step</li>
+    <li>hanu — soft breath</li>
+    <li>celo — bright sky</li>
+  </ol>
+
+  <button onclick="startTest()">READY</button>
+</div>
+
+<!-- ACTIVITIES MODE -->
+<div id="activities">
+
+  <div class="section">
+    <h2>1. Spelling Words (20)</h2>
+    <div class="question">1. <input></div>
+    <div class="question">2. <input></div>
+    <div class="question">3. <input></div>
+    <div class="question">4. <input></div>
+    <div class="question">5. <input></div>
+    <div class="question">6. <input></div>
+    <div class="question">7. <input></div>
+    <div class="question">8. <input></div>
+    <div class="question">9. <input></div>
+    <div class="question">10. <input></div>
+    <div class="question">11. <input></div>
+    <div class="question">12. <input></div>
+    <div class="question">13. <input></div>
+    <div class="question">14. <input></div>
+    <div class="question">15. <input></div>
+    <div class="question">16. <input></div>
+    <div class="question">17. <input></div>
+    <div class="question">18. <input></div>
+    <div class="question">19. <input></div>
+    <div class="question">20. <input></div>
+  </div>
+
+  <div class="section">
+    <h2>2. Matching</h2>
+    <div class="question">A. <input></div>
+    <div class="question">B. <input></div>
+    <div class="question">C. <input></div>
+    <div class="question">D. <input></div>
+    <div class="question">E. <input></div>
+  </div>
+
+  <div class="section">
+    <h2>3. Fill in the Blank</h2>
+    <div class="question">1. <input></div>
+    <div class="question">2. <input></div>
+    <div class="question">3. <input></div>
+    <div class="question">4. <input></div>
+    <div class="question">5. <input></div>
+  </div>
+
+  <div class="section">
+    <h2>4. Word → Meaning</h2>
+    <div class="question">1. <input></div>
+    <div class="question">2. <input></div>
+    <div class="question">3. <input></div>
+  </div>
+
+  <div class="section">
+    <h2>5. Meaning → Word</h2>
+    <div class="question">1. <input></div>
+    <div class="question">2. <input></div>
+    <div class="question">3. <input></div>
+  </div>
+
+  <div class="section">
+    <h2>6. Mini Quiz</h2>
+    <div class="question">1. <input></div>
+    <div class="question">2. <input></div>
+  </div>
+
+</div>
+
+<script>
+function startTest() {
+  document.getElementById("list-section").style.display = "none";
+  document.getElementById("activities").style.display = "block";
+}
+</script>
+
+</body>
+</html>

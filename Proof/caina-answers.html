@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Caina Test Answers</title>
+  <style>
+    body { font-family: Arial; margin: 20px; }
+    .qbox {
+      border: 1px solid #ccc;
+      padding: 10px;
+      margin-bottom: 12px;
+      background: #f9f9f9;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Caina Test — Answer Review</h1>
+
+<div id="answers"></div>
+
+<script>
+window.onload = function() {
+  let answers = JSON.parse(localStorage.getItem("cainaTestAnswers"));
+
+  let questions = {
+    a1:"Write the sound for A.",
+    a2:"Write the sound for E.",
+    a3:"Write the sound for I.",
+    a4:"Write the sound for O.",
+    a5:"Write the sound for U.",
+    a6:"Match the word 'bacina'.",
+    a7:"Match the word 'faba'.",
+    a8:"Match the word 'eaba'.",
+    a9:"Match the word 'mila'.",
+    a10:"Match the word 'naro'.",
+    a11:"Meaning of 'faba'.",
+    a12:"Meaning of 'eaba'.",
+    a13:"Meaning of 'gaba'.",
+    a14:"Meaning of 'haba'.",
+    a15:"Meaning of 'mila'.",
+    a16:"Meaning of 'naro'.",
+    a17:"Meaning of 'sina'.",
+    a18:"Meaning of 'taba'.",
+    a19:"Match the word for 'sun'.",
+    a20:"Match the word for 'person'.",
+    a21:"Translate 'sina do faba'.",
+    a22:"Translate 'sina do eaba'.",
+    a23:"Translate 'sina do taba'.",
+    a24:"Build a sentence.",
+    a25:"Choose the correct translation.",
+    a26:"Make it a question.",
+    a27:"Make it a question.",
+    a28:"Make it negative.",
+    a29:"Make it negative.",
+    a30:"Build your own sentence."
+  };
+
+  let correct = {
+    a1:"ah", a2:"eh", a3:"ee", a4:"oh", a5:"oo",
+    a6:"a", a7:"a", a8:"a", a9:"a", a10:"a",
+    a11:"fire", a12:"water", a13:"ground", a14:"air", a15:"sun",
+    a16:"moon", a17:"person", a18:"food",
+    a19:"a", a20:"a",
+    a21:"the person makes fire",
+    a22:"the person uses water",
+    a23:"the person eats food",
+    a24:"(varies)",
+    a25:"a",
+    a26:"sina do faba ka",
+    a27:"sina do eaba ka",
+    a28:"sina no do taba",
+    a29:"sina no do mila",
+    a30:"(varies)"
+  };
+
+  let output = "";
+
+  for (let key in answers) {
+    output += `
+      <div class="qbox">
+        <strong>Question:</strong> ${questions[key]}<br><br>
+        <strong>Correct answer:</strong> ${correct[key]}<br>
+        <strong>Your answer:</strong> ${answers[key]}
+      </div>
+    `;
+  }
+
+  document.getElementById("answers").innerHTML = output;
+};
+</script>
+
+</body>
+</html>

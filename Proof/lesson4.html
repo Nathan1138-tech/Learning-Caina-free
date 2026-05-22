@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Caina Self-Paced Course – Lesson 4: Grammar</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      margin: 20px;
+      line-height: 1.5;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-bottom: 20px;
+    }
+    th, td {
+      border: 1px solid #999;
+      padding: 6px;
+    }
+    th {
+      background-color: #eee;
+    }
+    .practice {
+      border: 1px solid #ccc;
+      padding: 12px;
+      background-color: #f9f9f9;
+      margin-top: 20px;
+    }
+    button {
+      margin-top: 6px;
+      padding: 6px 10px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Caina Self-Paced Course</h1>
+<h2>Lesson 4: Grammar</h2>
+
+<p>
+Welcome to Lesson 4! In this lesson, you’ll learn the core grammar rules of Caina.
+The grammar is simple and clean, designed to make sentences easy to build and understand.
+</p>
+
+<hr>
+
+<h2>1. Word Order</h2>
+
+<p>
+Caina uses a consistent sentence structure:
+</p>
+
+<p><strong>Person → Action → Object</strong></p>
+
+<p>Examples:</p>
+
+<ul>
+  <li><strong>sina do faba</strong> — the person makes fire</li>
+  <li><strong>sina do eaba</strong> — the person uses water</li>
+  <li><strong>sina do taba</strong> — the person eats food</li>
+</ul>
+
+<hr>
+
+<h2>2. Adding Descriptions</h2>
+
+<p>
+Adjectives (describing words) come <strong>after</strong> the noun they describe.
+</p>
+
+<table>
+  <tr>
+    <th>Caina</th>
+    <th>Meaning</th>
+  </tr>
+  <tr><td>sina mila</td><td>the bright person</td></tr>
+  <tr><td>faba naro</td><td>moon-fire (a poetic phrase)</td></tr>
+  <tr><td>taba haba</td><td>airy food (light food)</td></tr>
+</table>
+
+<p>
+This makes descriptions easy: just place the describing word after the main word.
+</p>
+
+<hr>
+
+<h2>3. Questions</h2>
+
+<p>
+To turn a sentence into a question, add the word <strong>ka</strong> at the end.
+</p>
+
+<table>
+  <tr>
+    <th>Sentence</th>
+    <th>Meaning</th>
+  </tr>
+  <tr><td>sina do taba</td><td>The person eats food.</td></tr>
+  <tr><td>sina do taba ka</td><td>Does the person eat food.</td></tr>
+</table>
+
+<hr>
+
+<h2>4. Negatives</h2>
+
+<p>
+To say “not,” add the word <strong>no</strong> before the action.
+</p>
+
+<table>
+  <tr>
+    <th>Caina</th>
+    <th>Meaning</th>
+  </tr>
+  <tr><td>sina no do faba</td><td>The person does not make fire.</td></tr>
+  <tr><td>sina no do eaba</td><td>The person does not use water.</td></tr>
+</table>
+
+<hr>
+
+<h2>5. Audio Practice</h2>
+
+<p>Tap play to hear grammar examples spoken aloud.</p>
+
+<audio controls>
+  <source src="grammar.mp3" type="audio/mpeg">
+  <source src="grammar.m4a" type="audio/mp4">
+  Your browser does not support the audio element.
+</audio>
+
+<hr>
+
+<h2>6. Interactive Practice</h2>
+
+<div class="practice">
+  <h3>Practice 1: Make It a Question</h3>
+
+  <p>sina do faba → <input id="q1" type="text" size="25"></p>
+  <p>sina do eaba → <input id="q2" type="text" size="25"></p>
+
+  <button onclick="checkQuestions()">Check Answers</button>
+  <p id="qResult"></p>
+</div>
+
+<script>
+function checkQuestions() {
+  let score = 0;
+
+  if (document.getElementById("q1").value.toLowerCase().includes("ka")) score++;
+  if (document.getElementById("q2").value.toLowerCase().includes("ka")) score++;
+
+  document.getElementById("qResult").innerHTML =
+    "You got " + score + "/2 correct!";
+}
+</script>
+
+<div class="practice">
+  <h3>Practice 2: Make It Negative</h3>
+
+  <p>sina do taba → <input id="n1" type="text" size="25"></p>
+  <p>sina do mila → <input id="n2" type="text" size="25"></p>
+
+  <button onclick="checkNeg()">Check Answers</button>
+  <p id="nResult"></p>
+</div>
+
+<script>
+function checkNeg() {
+  let score = 0;
+
+  if (document.getElementById("n1").value.toLowerCase().includes("no")) score++;
+  if (document.getElementById("n2").value.toLowerCase().includes("no")) score++;
+
+  document.getElementById("nResult").innerHTML =
+    "You got " + score + "/2 correct!";
+}
+</script>
+
+<div class="practice">
+  <h3>Practice 3: Build Your Own Sentence</h3>
+  <p>Use any grammar rule from this lesson.</p>
+
+  <p>Your sentence: <input id="custom" type="text" size="30"></p>
+
+  <button onclick="saveCustom()">Save</button>
+  <p id="customResult"></p>
+</div>
+
+<script>
+function saveCustom() {
+  let s = document.getElementById("custom").value.trim();
+
+  if (!s) {
+    document.getElementById("customResult").innerHTML =
+      "Please enter a sentence.";
+    return;
+  }
+
+  document.getElementById("customResult").innerHTML =
+    "Saved! Your sentence: <strong>" + s + "</strong>";
+}
+</script>
+
+<hr>
+
+<h2>7. Course Complete!</h2>
+<p>
+You’ve finished the four core lessons of the Caina language course.
+You now know the alphabet, basic words, sentences, and grammar.
+</p>
+<p> take a test to find out</p>
+
+<li><a href="course.html">Self‑Paced Course</a></li>
+
+</body>
+</html>
